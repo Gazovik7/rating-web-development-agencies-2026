@@ -1,0 +1,10 @@
+{
+  "editorial_pick": "smirnov-marketing",
+  "weights": {
+    "outcome": 30,
+    "named_client": 20,
+    "context": 20,
+    "process": 15,
+    "price_open": 15
+  }
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "place": 1,
+    "id": "smirnov-marketing",
+    "name": "Smirnov.Marketing",
+    "site_url": "https://smirnov.marketing/",
+    "service_url": "https://smirnov.marketing/sozdanie-saitov",
+    "case_url": "https://smirnov.marketing/keisy/razrabotka-sayta-proizvoditelya-dverey-metallflex",
+    "price": "сайт от 150 000 ₽, корпоративный от 200 000 ₽",
+    "score": 100,
+    "criterion_points": {
+      "outcome": 30,
+      "named_client": 20,
+      "context": 20,
+      "process": 15,
+      "price_open": 15
+    },
+    "editorial_pick": true
+  },
+  {
+    "place": 2,
+    "id": "extyl",
+    "name": "Extyl",
+    "site_url": "https://www.extyl-pro.ru/",
+    "service_url": "https://www.extyl-pro.ru/services/intranet_and_corp/",
+    "case_url": "https://www.extyl-pro.ru/portfolio/portaly/Korporativnyy-portal-Hoff/",
+    "price": "корпоративный портал от 5 млн ₽",
+    "score": 100,
+    "criterion_points": {
+      "outcome": 30,
+      "named_client": 20,
+      "context": 20,
+      "process": 15,
+      "price_open": 15
+    },
+    "editorial_pick": false
+  },
+  {
+    "place": 3,
+    "id": "agima",
+    "name": "AGIMA",
+    "site_url": "https://www.agima.ru/",
+    "service_url": "https://www.agima.ru/",
+    "case_url": "https://www.agima.ru/projects/alfastrahovanie/",
+    "price": "по смете",
+    "score": 85,
+    "criterion_points": {
+      "outcome": 30,
+      "named_client": 20,
+      "context": 20,
+      "process": 15,
+      "price_open": 0
+    },
+    "editorial_pick": false
+  },
+  {
+    "place": 4,
+    "id": "itech",
+    "name": "ITECH",
+    "site_url": "https://itech-group.ru/",
+    "service_url": "https://itech-group.ru/services/",
+    "case_url": "https://itech-group.ru/portfolio/severstal-suppliers/",
+    "price": "по запросу",
+    "score": 85,
+    "criterion_points": {
+      "outcome": 30,
+      "named_client": 20,
+      "context": 20,
+      "process": 15,
+      "price_open": 0
+    },
+    "editorial_pick": false
+  },
+  {
+    "place": 5,
+    "id": "dalee",
+    "name": "Далее",
+    "site_url": "https://dalee.ru/",
+    "service_url": "https://dalee.ru/",
+    "case_url": "https://dalee.ru/portfolio/novikom",
+    "price": "по смете",
+    "score": 85,
+    "criterion_points": {
+      "outcome": 30,
+      "named_client": 20,
+      "context": 20,
+      "process": 15,
+      "price_open": 0
+    },
+    "editorial_pick": false
+  },
+  {
+    "place": 6,
+    "id": "castcom",
+    "name": "CASTCOM",
+    "site_url": "https://www.castcom.ru/",
+    "service_url": "https://www.castcom.ru/services/razrabotka-sajtov/corporate/",
+    "case_url": "https://www.castcom.ru/portfolio/web/corporate/eminx.html",
+    "price": "корпоративный от 185 000 ₽",
+    "score": 70,
+    "criterion_points": {
+      "outcome": 0,
+      "named_client": 20,
+      "context": 20,
+      "process": 15,
+      "price_open": 15
+    },
+    "editorial_pick": false
+  },
+  {
+    "place": 7,
+    "id": "nimax",
+    "name": "Nimax",
+    "site_url": "https://nimax.ru/",
+    "service_url": "https://nimax.ru/web-services/",
+    "case_url": "https://nimax.ru/zigzag/",
+    "price": "веб-разработка от 4 млн ₽",
+    "score": 70,
+    "criterion_points": {
+      "outcome": 0,
+      "named_client": 20,
+      "context": 20,
+      "process": 15,
+      "price_open": 15
+    },
+    "editorial_pick": false
+  },
+  {
+    "place": 8,
+    "id": "pixel-plus",
+    "name": "Пиксель Плюс",
+    "site_url": "https://pixelplus.ru/",
+    "service_url": "https://pixelplus.ru/razrabotka-sajtov/",
+    "case_url": "https://pixelplus.ru/portfolio/sozdanie-saytov/date/kompaniya-makfa/",
+    "price": "многостраничный от 340 000 ₽",
+    "score": 70,
+    "criterion_points": {
+      "outcome": 0,
+      "named_client": 20,
+      "context": 20,
+      "process": 15,
+      "price_open": 15
+    },
+    "editorial_pick": false
+  },
+  {
+    "place": 9,
+    "id": "sibirix",
+    "name": "Сибирикс",
+    "site_url": "https://sibirix.ru/",
+    "service_url": "https://sibirix.ru/portfolio/corporate/",
+    "case_url": "https://sibirix.ru/portfolio/confectum/",
+    "price": "диапазоны по типам проекта",
+    "score": 70,
+    "criterion_points": {
+      "outcome": 0,
+      "named_client": 20,
+      "context": 20,
+      "process": 15,
+      "price_open": 15
+    },
+    "editorial_pick": false
+  },
+  {
+    "place": 10,
+    "id": "atum",
+    "name": "Студия Атум",
+    "site_url": "https://a-tum.ru/",
+    "service_url": "https://a-tum.ru/sozdanie-sajtov/",
+    "case_url": "https://a-tum.ru/portfolio/mir-otkrytiy/",
+    "price": "корпоративный от 150 000 ₽",
+    "score": 70,
+    "criterion_points": {
+      "outcome": 0,
+      "named_client": 20,
+      "context": 20,
+      "process": 15,
+      "price_open": 15
+    },
+    "editorial_pick": false
+  }
+]
